@@ -1,0 +1,217 @@
+/* Overall dashboard */
+.dashboard {
+  padding: 30px;
+  max-width: 1300px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.tabs button {
+  padding: 12px 25px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  color: #555;
+}
+
+.tabs button.active {
+  border-bottom-color: #1e88e5;
+  /* bright blue */
+  font-weight: 600;
+  color: #1e88e5;
+}
+
+.tabs button:hover {
+  color: #1e88e5;
+}
+
+/* Stats cards */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #ffffff, #f1f5f9);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  margin-bottom: 12px;
+  color: #777;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.stat-card p {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Forms */
+.add-paint-form,
+.transaction-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+.add-paint-form input,
+.transaction-form input,
+.transaction-form select {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.add-paint-form input:focus,
+.transaction-form input:focus,
+.transaction-form select:focus {
+  border-color: #1e88e5;
+  outline: none;
+  box-shadow: 0 0 6px rgba(30, 136, 229, 0.2);
+}
+
+.add-paint-form button,
+.transaction-form button {
+  background: #1e88e5;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.add-paint-form button:hover,
+.transaction-form button:hover {
+  background: #1565c0;
+  transform: translateY(-2px);
+}
+
+/* Paint grid */
+.paints-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.paint-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.paint-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.paint-card h4 {
+  margin: 0 0 8px 0;
+  color: #1e88e5;
+}
+
+.paint-card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+/* Paint actions */
+.paint-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.btn-stock {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  background: #f8f9fa;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-stock:hover {
+  background: #e3f2fd;
+  border-color: #1e88e5;
+}
+
+.btn-stock:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Transactions */
+.transactions-list {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.transaction-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr 2fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.withdrawal {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.restock {
+  color: #43a047;
+  font-weight: bold;
+}
+
+/* Charts */
+.charts {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  margin-top: 25px;
+}
+
+.chart-container {
+  margin-top: 20px;
+}
