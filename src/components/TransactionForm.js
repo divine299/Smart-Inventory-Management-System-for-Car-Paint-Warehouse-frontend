@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import axios from 'axios';
 
-const API_BASE = 'http://127.0.0.1:5000/api';
+const API_BASE = process.env.REACT_APP_API_BASE;
 
 function TransactionForm({ paints, onTransactionAdded }) {
   const [formData, setFormData] = useState({
@@ -48,7 +48,7 @@ function TransactionForm({ paints, onTransactionAdded }) {
           </option>
         ))}
       </select>
-      
+
       <input
         type="number"
         name="change"
@@ -57,7 +57,7 @@ function TransactionForm({ paints, onTransactionAdded }) {
         onChange={handleChange}
         required
       />
-      
+
       <input
         type="text"
         name="note"
@@ -66,7 +66,7 @@ function TransactionForm({ paints, onTransactionAdded }) {
         onChange={handleChange}
         required
       />
-      
+
       <button type="submit">Submit Transaction</button>
     </form>
   );
