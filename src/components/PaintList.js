@@ -1,7 +1,7 @@
 import React from 'react';
 import axios from 'axios';
 
-const API_BASE = 'http://127.0.0.1:5000/api';
+const API_BASE = process.env.REACT_APP_API_BASE;
 
 function PaintList({ paints, onUpdate }) {
   const handleUpdateStock = async (paintId, newQuantity) => {
@@ -46,5 +46,6 @@ function PaintList({ paints, onUpdate }) {
     </div>
   );
 }
+
 
 export default PaintList;
