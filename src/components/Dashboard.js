@@ -6,7 +6,7 @@ import TransactionForm from './TransactionForm';
 import StockCharts from './StockCharts';
 import './Dashboard.css';
 
-const API_BASE = 'http://127.0.0.1:5000/api';
+const API_BASE = process.env.REACT_APP_API_BASE;
 
 function Dashboard() {
   const [paints, setPaints] = useState([]);
@@ -112,5 +112,6 @@ function Dashboard() {
     </div>
   );
 }
+
 
 export default Dashboard;
